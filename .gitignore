@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+.env.example
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker / volumes locais
+data/
+postgres-data/
+*.log
+
+# Pyproject/Build
+dist/
+build/
+
+# Jupyter (se usar)
+.ipynb_checkpoints/
